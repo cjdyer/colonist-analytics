@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:24:28.691Z",
+  "generatedAt": "2026-12-20T09:33:37.623Z",
   "topN": 200,
   "modes": [
     "Classic4P",
@@ -7,10 +7,10 @@
     "CitiesAndKnights4P",
     "Rush4P"
   ],
-  "playersCrawled": 767,
+  "playersCrawled": 769,
   "historyFailures": 0,
   "gamesTotal": 60000,
-  "gamesAdded": 4457,
+  "gamesAdded": 4014,
   "retentionDays": 60,
   "season": {
     "number": 19,
