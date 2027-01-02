@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:20:02.179Z",
+  "generatedAt": "2027-01-02T10:34:20.541Z",
   "topN": 200,
   "modes": [
     "Classic4P",
@@ -10,7 +10,7 @@
   "playersCrawled": 768,
   "historyFailures": 0,
   "gamesTotal": 60000,
-  "gamesAdded": 3434,
+  "gamesAdded": 3744,
   "retentionDays": 60,
   "season": {
     "number": 19,
